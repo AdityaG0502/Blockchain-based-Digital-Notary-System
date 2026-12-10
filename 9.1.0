@@ -1,0 +1,18 @@
+
+up to date, audited 1678 packages in 5s
+
+266 packages are looking for funding
+  run `npm fund` for details
+
+52 vulnerabilities (14 low, 8 moderate, 30 high)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.
